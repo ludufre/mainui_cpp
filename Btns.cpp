@@ -34,6 +34,9 @@ CBtnsManager::LoadBmpButtons
 */
 void CBtnsManager::LoadBmpButtons()
 {
+#if XASH_EMSCRIPTEN
+	return;
+#endif
 	if( uiStatic.lowmemory || uiStatic.renderPicbuttonText )
 		return;
 
